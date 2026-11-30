@@ -1,0 +1,351 @@
+{
+  "model_name": "Logistic Regression",
+  "primary_metric": "ROC-AUC",
+  "target": "default",
+  "feature_columns": [
+    "loan_term_months",
+    "loan_amount",
+    "installment_rate_pct",
+    "age",
+    "existing_credits",
+    "dependents",
+    "checking_account_status",
+    "credit_history",
+    "loan_purpose",
+    "savings_account_balance",
+    "employment_since",
+    "gender",
+    "marital_status",
+    "personal_status_sex",
+    "guarantor",
+    "property_ownership",
+    "other_installment_plans",
+    "housing_type",
+    "job_skill_level",
+    "telephone_registered",
+    "foreign_worker"
+  ],
+  "derived_columns": [
+    "monthly_loan_burden"
+  ],
+  "numeric_columns": [
+    "loan_term_months",
+    "loan_amount",
+    "installment_rate_pct",
+    "age",
+    "existing_credits",
+    "dependents",
+    "monthly_loan_burden"
+  ],
+  "categorical_columns": [
+    "checking_account_status",
+    "credit_history",
+    "loan_purpose",
+    "savings_account_balance",
+    "employment_since",
+    "gender",
+    "marital_status",
+    "personal_status_sex",
+    "guarantor",
+    "property_ownership",
+    "other_installment_plans",
+    "housing_type",
+    "job_skill_level",
+    "telephone_registered",
+    "foreign_worker"
+  ],
+  "feature_metadata": {
+    "loan_term_months": {
+      "type": "numeric",
+      "min": 4.0,
+      "max": 60.0,
+      "median": 18.0
+    },
+    "loan_amount": {
+      "type": "numeric",
+      "min": 276.0,
+      "max": 15945.0,
+      "median": 2317.0
+    },
+    "installment_rate_pct": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 4.0,
+      "median": 3.0
+    },
+    "age": {
+      "type": "numeric",
+      "min": 19.0,
+      "max": 75.0,
+      "median": 33.0
+    },
+    "existing_credits": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 4.0,
+      "median": 1.0
+    },
+    "dependents": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 2.0,
+      "median": 1.0
+    },
+    "checking_account_status": {
+      "type": "categorical",
+      "values": [
+        "balance 100-500 DM",
+        "balance 500 DM or more",
+        "balance below 100 DM",
+        "no checking account"
+      ]
+    },
+    "credit_history": {
+      "type": "categorical",
+      "values": [
+        "all credits at this bank paid back duly",
+        "critical account / other credits existing",
+        "delayed payments in the past",
+        "existing credits paid back duly to date",
+        "no prior credits / all paid back duly"
+      ]
+    },
+    "loan_purpose": {
+      "type": "categorical",
+      "values": [
+        "business",
+        "domestic appliances",
+        "education",
+        "furniture or equipment",
+        "new car",
+        "other",
+        "radio or television",
+        "repairs",
+        "retraining",
+        "used car"
+      ]
+    },
+    "savings_account_balance": {
+      "type": "categorical",
+      "values": [
+        "100-500 DM",
+        "1000 DM or more",
+        "500-1000 DM",
+        "below 100 DM",
+        "unknown / no savings account"
+      ]
+    },
+    "employment_since": {
+      "type": "categorical",
+      "values": [
+        "1-4 years",
+        "4-7 years",
+        "7 years or more",
+        "below 1 year",
+        "unemployed"
+      ]
+    },
+    "gender": {
+      "type": "categorical",
+      "values": [
+        "female",
+        "male"
+      ]
+    },
+    "marital_status": {
+      "type": "categorical",
+      "values": [
+        "divorced or separated",
+        "married or previously married",
+        "married or widowed",
+        "single"
+      ]
+    },
+    "personal_status_sex": {
+      "type": "categorical",
+      "values": [
+        "female, married / divorced / separated",
+        "male, divorced or separated",
+        "male, married or widowed",
+        "male, single"
+      ]
+    },
+    "guarantor": {
+      "type": "categorical",
+      "values": [
+        "co-applicant",
+        "guarantor"
+      ]
+    },
+    "property_ownership": {
+      "type": "categorical",
+      "values": [
+        "building society savings or life insurance",
+        "other",
+        "real estate",
+        "unknown / no property"
+      ]
+    },
+    "other_installment_plans": {
+      "type": "categorical",
+      "values": [
+        "bank",
+        "stores"
+      ]
+    },
+    "housing_type": {
+      "type": "categorical",
+      "values": [
+        "for free",
+        "own",
+        "rent"
+      ]
+    },
+    "job_skill_level": {
+      "type": "categorical",
+      "values": [
+        "management / self-employed / highly qualified",
+        "skilled employee / official",
+        "unemployed / unskilled non-resident",
+        "unskilled resident"
+      ]
+    },
+    "telephone_registered": {
+      "type": "categorical",
+      "values": [
+        "no",
+        "yes"
+      ]
+    },
+    "foreign_worker": {
+      "type": "categorical",
+      "values": [
+        "no",
+        "yes"
+      ]
+    }
+  },
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.74,
+      "Precision": 0.5465116279069767,
+      "Recall": 0.7833333333333333,
+      "F1-score": 0.6438356164383562,
+      "ROC-AUC": 0.8099999999999999,
+      "TN": 101,
+      "FP": 39,
+      "FN": 13,
+      "TP": 47
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.725,
+      "Precision": 0.5324675324675324,
+      "Recall": 0.6833333333333333,
+      "F1-score": 0.5985401459854015,
+      "ROC-AUC": 0.7876190476190477,
+      "TN": 104,
+      "FP": 36,
+      "FN": 19,
+      "TP": 41
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.745,
+      "Precision": 0.5616438356164384,
+      "Recall": 0.6833333333333333,
+      "F1-score": 0.6165413533834586,
+      "ROC-AUC": 0.7829761904761905,
+      "TN": 108,
+      "FP": 32,
+      "FN": 19,
+      "TP": 41
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.62,
+      "Precision": 0.42452830188679247,
+      "Recall": 0.75,
+      "F1-score": 0.5421686746987951,
+      "ROC-AUC": 0.7047023809523809,
+      "TN": 79,
+      "FP": 61,
+      "FN": 15,
+      "TP": 45
+    }
+  ],
+  "best_metrics": {
+    "accuracy": 0.74,
+    "precision": 0.5465116279069767,
+    "recall": 0.7833333333333333,
+    "f1": 0.6438356164383562,
+    "roc_auc": 0.8099999999999999,
+    "tn": 101,
+    "fp": 39,
+    "fn": 13,
+    "tp": 47
+  },
+  "baseline_metrics": {
+    "accuracy": 0.7,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5
+  },
+  "confusion_matrix": [
+    [
+      101,
+      39
+    ],
+    [
+      13,
+      47
+    ]
+  ],
+  "classification_report": {
+    "Repaid": {
+      "precision": 0.8859649122807017,
+      "recall": 0.7214285714285714,
+      "f1-score": 0.7952755905511811,
+      "support": 140.0
+    },
+    "Default": {
+      "precision": 0.5465116279069767,
+      "recall": 0.7833333333333333,
+      "f1-score": 0.6438356164383562,
+      "support": 60.0
+    },
+    "accuracy": 0.74,
+    "macro avg": {
+      "precision": 0.7162382700938392,
+      "recall": 0.7523809523809524,
+      "f1-score": 0.7195556034947687,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.7841289269685842,
+      "recall": 0.74,
+      "f1-score": 0.7498435983173337,
+      "support": 200.0
+    }
+  },
+  "risk_thresholds": {
+    "low_max": 0.2,
+    "medium_max": 0.5
+  },
+  "train_rows": 800,
+  "test_rows": 200,
+  "random_state": 42,
+  "test_size": 0.2,
+  "balance_classes": true,
+  "cap_outliers": false,
+  "scale_numeric": true,
+  "signature": "38d0d36a6840f11c6072b46e58bdcd899feea580",
+  "dataset_source": "UCI Statlog German Credit (public proxy dataset)",
+  "trained_at": "2026-11-30T12:29:51+00:00",
+  "target_mapping": {
+    "0": "0",
+    "1": "1"
+  }
+}
