@@ -4,6 +4,8 @@ A complete, working Streamlit application for exploring loan portfolios, trainin
 models, explaining predictions and reviewing scored borrowers. It is designed as a portfolio-quality
 data science product with a professional fintech UI, reusable modules and local persistence.
 
+**Author:** Sanskriti Gilda · [GitHub](https://github.com/sanskritigilda)
+
 > **Important disclosure:** the bundled dataset is a public credit-risk proxy (UCI Statlog German
 > Credit), **not** actual microfinance institution data. No borrower records are fabricated. All
 > dashboard statistics, metrics and insights are computed from the active dataset or a model
